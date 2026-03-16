@@ -2,14 +2,21 @@ package com.queiroz.Gerenciamento_Livros.models;
 
 import jakarta.persistence.*;
 
-@Entity
+@Entity(name = "Livro")
 @Table(name = "tb_livro")
 public class LivroModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "LVR_ID")
     private Long id;
+
+    @Column(name = "LVR_TITULO")
     private String titulo;
+
+    @Column(name = "LVR_AUTOR")
     private String autor;
+
+    @Column(name = "LVR_ANOPUBLICACAO")
     private Integer anoPublicacao;
 
     public LivroModel() {
